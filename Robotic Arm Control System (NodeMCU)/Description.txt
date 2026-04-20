@@ -1,0 +1,37 @@
+📌 Overview
+
+This project involves the development of a WiFi-enabled robotic arm using NodeMCU (ESP8266) and multiple servo motors. The system allows remote control of the robotic arm through a web-based interface using wireless communication.
+
+⚙️ Components Used
+NodeMCU (ESP8266)
+Servo Motors (3–5 DOF depending on setup)
+External Power Supply (Battery)
+Jumper wires & Breadboard
+Mechanical arm structure
+
+🌐 Communication & Protocols
+WiFi Communication: NodeMCU connects to a local network
+HTTP Protocol: Used to send control commands from browser/app to NodeMCU
+Client-Server Model:
+NodeMCU acts as a web server
+User sends requests via browser (GET/POST)
+(Optional mention if true) MQTT can be used for real-time control
+
+⚡ Working Principle
+The robotic arm consists of multiple servo motors, each controlling a joint
+Each servo receives PWM signals from NodeMCU to adjust angle (0–180°)
+User sends commands via WiFi (e.g., move arm, rotate base, open gripper)
+NodeMCU processes requests and updates servo positions accordingly
+Enables real-time wireless control of arm movement
+
+🔧 Key Features
+Wireless control via WiFi
+Multi-axis motion using servo motors
+Real-time response to user input
+Expandable to automation or AI control
+
+🚀 Future Improvements
+Add mobile app / joystick control
+Integrate camera for vision-based control
+Use MQTT for faster real-time communication
+Add feedback sensors (closed-loop control)

@@ -1,0 +1,24 @@
+📡 Mini Radar System using ESP32 🔍
+
+Recently built a small Mini Radar System that scans its surroundings and detects nearby objects using ultrasonic sensing and servo rotation.
+The radar works by rotating an ultrasonic sensor using a servo motor. As it scans different angles, the system measures the distance of objects and displays the information in real time.
+
+🔧 Components Used
+• ESP32
+• Ultrasonic Sensor (HC-SR04)
+• Servo Motor
+• LCD Display
+• Breadboard & jumper wires
+
+💡 Concept
+The idea behind this project was to simulate a basic radar scanning mechanism where the sensor continuously rotates, measures distance, and monitors objects in its field of view.
+
+Through this project, I explored:
+• Sensor interfacing with ESP32
+• Distance measurement using ultrasonic waves
+• Servo motor control
+• Real-time embedded system monitoring
+
+Hands-on projects like this are a great way to better understand IoT, robotics, and embedded systems.
+
+Looking forward to building more practical systems and improving my skills in electronics and IoT development 🚀

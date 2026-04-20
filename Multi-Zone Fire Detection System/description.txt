@@ -1,0 +1,21 @@
+🚨 5-Channel Fire Detection System using ESP32 🔥
+
+Built a small embedded system project that detects fire across multiple zones using ESP32 and flame sensors.
+
+This prototype uses 5 flame sensors to monitor different directions. When no fire is detected, the LCD displays “All Clear”, and if any sensor detects flame, the system can trigger alerts.
+
+🔧 Components Used
+• ESP32
+• 5 Flame Sensors
+• 16×2 LCD Display (I2C)
+• Breadboard & jumper wires
+
+💡 Concept
+The goal was to design a simple multi-zone fire detection system that can monitor several areas simultaneously instead of relying on a single sensor.
+
+Projects like these help strengthen understanding of:
+• Embedded systems
+• Sensor integration
+• Real-time monitoring systems
+
+Excited to keep exploring IoT, robotics, and embedded systems through more hands-on builds.

@@ -1,0 +1,22 @@
+Built a 4WD robot car as a hands-on robotics project, focusing on motor control, power management, and real-world troubleshooting.
+
+Main components used:
+• Arduino Uno
+• L298N motor driver
+• 4 BO geared motors (4WD setup)
+• Lithium-ion batteries
+• Chassis & wheels
+
+One of the biggest lessons from this build was understanding the importance of the right power source.
+
+My first attempt used regular batteries. The car moved, but performance was weak and inconsistent. After troubleshooting and learning from the results, I realized they weren’t suitable for motor-driven projects.
+I’ve now switched to lithium-ion cells, which are far better suited for robotics and embedded systems.
+
+Why Li-ion batteries work better:
+• Higher current output → better torque & speed
+• Rechargeable → reusable & cost-effective
+• Stable power delivery → consistent performance
+• Lightweight with high energy density
+
+This project reminded me that mistakes aren’t failures — they’re feedback. Each iteration improved both the machine and my understanding.
+On to the next upgrade. 🚗⚡
